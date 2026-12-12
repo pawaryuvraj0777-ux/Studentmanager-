@@ -1,3 +1,3 @@
 # Studentmanager
 <p>this is my first repository</p>
-author = yuvraj pawar
+author = yuvraj (studentmanager)
